@@ -1,0 +1,15 @@
+Package: repres
+Title: Create reproducible research procts
+Version: 0.1.0
+Authors@R: 
+    person(
+			given   = "Brian Albert",
+			family  = "Monroe",
+			email   = "brianalbertmonroe@gmail.com",
+			role    = c("aut", "cre"),
+			comment = c(ORCID = "0000-0003-0830-9793"))
+Description: This package creates a local file that facilitates reproducible research. The file is meant to be sourced at the start of other files and overrides base functions for loading libraries and installing packages. It first creates a local R repo which is populated with the packages used in the project. The project can then be distributed with all packages used, without having to depend on external repos keeping old versions of packages available.
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.2.3
