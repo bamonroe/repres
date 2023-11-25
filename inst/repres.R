@@ -22,7 +22,9 @@ top_level_dirs <- function(top_level = NULL) {
     # I set this to be one level up from where the code is run
     # It should be a relative path for reproducibility
     top_level <- getOption("repres_top_level", default = getwd())
+    top_level <- normalizePath(top_level, mustWork = FALSE)
   } else {
+    top_level <- normalizePath(top_level, mustWork = FALSE)
     options(repres_top_level = top_level)
   }
 
